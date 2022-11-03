@@ -18,7 +18,7 @@ Esta reunión determina el comienzo de la iteración 0
 
 _**Fecha límite para completar los requisitos del acta: 26/10/2022**_
 
-## Temas a discutir:
+## Temas a discutir en la próxima reunión:
 1. Casos de Uso
 2. Estimación de Costes/Esfuerzo
 

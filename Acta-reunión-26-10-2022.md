@@ -10,6 +10,9 @@
 **Ausentes:**
 Nadie
 
+## Consideraciones:
+Ninguna.
+
 ## Temas discutidos:
 1. Selección de Casos de Uso, reducido a 12 casos
 2. Asignación de prioridades a los Casos de Uso
@@ -17,9 +20,6 @@ Nadie
 4. Estimación de Iteraciones futuras 11 (10 por Casos de Uso y la final)
 5. Asumimos unos costes de 1000€ en Recursos Humanos y 500€ en facturas por Iteración
 6. Determinación de habilidades de cada miembro del grupo
-
-## Consideraciones:
-Ninguna.
 
 ## Temas a discutir en la próxima reunión:
 1. Discusión de la planificación temportal.

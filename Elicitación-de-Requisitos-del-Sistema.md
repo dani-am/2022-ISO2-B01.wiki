@@ -1,4 +1,4 @@
-#Versión 0.1
+## Versión 0.1
 
 Estarían los requisitos de los peregrinos y los de los dueños de hostales, restaurantes, paradas de interés turístico…
 Requisitos de los dueños de negocios:
@@ -45,3 +45,5 @@ PRIORIDADES:
 8. Caso de uso 8, análisis de reseñas.
 9. Caso de uso 9, número de peregrinos (y los satisfechos).
 10. Caso de uso 10 de los no funcionales, número de negocios.
+
+## Versión 0.2

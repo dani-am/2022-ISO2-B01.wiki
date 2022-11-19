@@ -150,3 +150,9 @@ Interacción 0
 - Creación de la planificación definitiva de la Iteración 0
 - Restructuración de las tablas de fase
 - Modularizarían del proyecto en 2 aplicaciones
+
+**Temas a discutir:**
+- Plan de configuración
+- Finalizar las tables de fase
+
+Próxima reunión el 21/11/2022 a las 18:30 en la Alu

@@ -132,3 +132,21 @@ Iteración 0
 Fecha límite para completar los requisitos del acta: 16/1/2022
 
 Próxima reunión el 16/11/2022 a las 11:30 en la Alu
+
+## 19/11/2022
+Interacción 0
+
+**Presentes:**
+
+- Daniel
+- Angela
+- Mario
+- Yolanda
+- Guillermo
+- Rodrigo
+
+**Temas discutidos:**
+- Reorganización del proyecto
+- Creación de la planificación definitiva de la Iteración 0
+- Restructuración de las tablas de fase
+- Modularizarían del proyecto en 2 aplicaciones

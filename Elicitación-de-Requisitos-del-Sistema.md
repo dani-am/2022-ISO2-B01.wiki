@@ -1,4 +1,4 @@
-##Versión 0.1
+#Versión 0.1
 
 Estarían los requisitos de los peregrinos y los de los dueños de hostales, restaurantes, paradas de interés turístico…
 Requisitos de los dueños de negocios:

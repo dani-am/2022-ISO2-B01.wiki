@@ -47,3 +47,14 @@ PRIORIDADES:
 10. Caso de uso 10 de los no funcionales, número de negocios.
 
 ## Versión 0.2
+
+Considerando una restructuración del contenido del proyecto se ha determinado la limitación de el número de casos de uso a una cantidad más manejable y de contenido más genérico, a los cuales se les añadirán implementaciones deseables en cada una de las distintas aplicaciones del proyecto.
+
+Los nuevos casos de uso del proyecto quedan listados a continuación:
+
+1. Caso de Uso 1: Registro en la aplicación.
+2. Caso de Uso 2: Modificación de Dueños.
+3. Caso de Uso 3: Análisis de reseñas.
+4. Caso de Uso 4: Añadir comentarios.
+5. Caso de Uso 5: Creación de Ofertas.
+6. Caso de Uso 6: Planificación de la ruta.

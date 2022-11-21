@@ -61,7 +61,7 @@ Los nuevos casos de uso del proyecto quedan listados a continuación:
 6. Caso de Uso 6: Planificación de la ruta.
 ### Supuestos de gestión costes/tiempo
 
-## Versión 0.1
+#### Versión 0.1
 Dia 25/10/2022 hora 17:00h
 
 **Supuestos:**
@@ -74,7 +74,7 @@ Dia 25/10/2022 hora 17:00h
 - El resto 35€/h es decir 910€ al mes.
 - No todos sabemos lo mismo y la repartición de tareas queda en manos del jefe.
 
-## Versión 0.2
+#### Versión 0.2
 Dia 03/11/2022
 
 **Supuestos restructurados:**

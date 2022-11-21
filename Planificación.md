@@ -27,16 +27,15 @@ Requisitos de los dueños de negocios:
 
 Cada requisito corresponde a un Caso de Uso. En la wiki estimamos unos requisitos de entre 6 y 12 por lo que en la reunión decidiremos cuales descartamos.
 
-
-
 **ACTUALIZACIÓN DE REQUISITOS A CASOS DE USO TRAS LA REUNIÓN DEL MIÉRCOLES 26/10/22**
 
 Requisito 1,2,3,4 de los dueños se unifican en un solo caso de uso. (modificación de dueños sobre negocios)
 Requisito 6 y 7 de los dueños se unifican (leer y responder comentarios).
 Requisitos 2 y 3 de los peregrinos se unifican en un solo caso de uso.
 De los requisitos no funcionales se juntan el 2 y 3 como su el 3 fuese un filtro del 2.
-PRIORIDADES:
 
+### Asignación de casos de uso
+PRIORIDADES:
 1. Caso de uso 1, modificación de dueños.
 2. Caso de uso 2, planificación de la ruta.
 3. Caso de uso 3, creación de ofertas.
@@ -60,7 +59,6 @@ Los nuevos casos de uso del proyecto quedan listados a continuación:
 4. Caso de Uso 4: Añadir comentarios.
 5. Caso de Uso 5: Creación de Ofertas.
 6. Caso de Uso 6: Planificación de la ruta.
-### Asignación de casos de uso
 ### Supuestos de gestión costes/tiempo
 ### Modularizarían del proyecto
 Se ha decidido hacer dos aplicaciones, una para el servidor y otra para dueños y peregrinos (Estamos haciendo un mismo caso de uso con varias funcionalidades consistentes)...

@@ -119,6 +119,11 @@ Se ha decidido hacer dos aplicaciones, una para el servidor y otra para dueños 
   - Servidor
     - Procesar los datos introducidos por el cliente, validar la ruta generada y mostrársela al usuario.
 ### Elaboración tablas de fase
+A continuación la elaboración de las tablas de las aplicaciones y el proyecto en general:
+![Tabla1_Requisitos funcionales](https://user-images.githubusercontent.com/91546381/201991184-9f820bf1-84b7-4c5a-a361-8568f396635f.JPG)
+![Tabla2_Casos de Uso_Cliente](https://user-images.githubusercontent.com/91546381/203129204-cf63e560-1b3b-476b-8204-1d226df55d97.JPG)
+![Tabla2_Casos de Uso_Servidor](https://user-images.githubusercontent.com/91546381/203129254-67ebe1a0-90b5-4d17-93b1-294fc71e48ba.JPG)
+![Tabla3](https://user-images.githubusercontent.com/91546381/201991250-d55c60cb-04f8-4944-baba-344bc84e1d42.JPG)
 
 ***
 

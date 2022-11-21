@@ -156,3 +156,24 @@ Interacción 0
 - Finalizar las tables de fase
 
 Próxima reunión el 21/11/2022 a las 18:30 en la Alu
+
+## 21/11/2022
+Interacción 0
+
+**Presentes:**
+
+- Daniel
+- Angela
+- Mario
+- Yolanda
+- Guillermo
+- Rodrigo
+
+**Temas discutidos:**
+- Finalización de la planificación de la Interacción 0
+- Plan de gestión de la configuración
+
+**Temas a discutir:**
+- Planificación de la iteración 1
+
+Próxima reunión el 24/11/2022 a las 18:30 en la Alu

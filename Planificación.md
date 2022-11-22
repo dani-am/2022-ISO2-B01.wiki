@@ -87,7 +87,15 @@ Dia 03/11/2022
 - El resto 35€/h es decir 910€ al mes.
 - Todos sabemos lo mismo y el jefe es quien determina quien hace cada tarea.
 ### Modularizarían del proyecto
-Se ha decidido hacer dos aplicaciones, una para el servidor y otra para dueños y peregrinos (Estamos haciendo un mismo caso de uso con varias funcionalidades consistentes)...
+
+En cuanto al número de aplicaciones ha desarrollar para el proyecto se han presentado númerosas ideas y motivos, pero finalmente se ha llegando al consenso de que se desarrollaran dos aplicaciones.
+
+Una aplicación centrada en las funcionalidades del servidor del proyecto, el cual gestionará y procesará los datos enviados por los clientes de forma que dichos datos sean validados correctamente o se les envíe la respuesta adecuada para cada petición.
+
+Una aplicación dedicada a los clientes del proyecto, los dueños y peregrinos. Se considera que ambos usuarios son muy parecidos a nivel de estructuración de datos y de envío de peticiones, difiriendo en las funcionalidades que ejecutan cada uno.
+
+Se está desarrollando un mismo caso de uso con varias funcionalidades consistentes.
+
 1. Registro en la aplicación
   - Dueños y peregrinos:
     - Determinar antes del registro si se es peregrino o dueño, de esta forma se podrá usar la misma cuenta tanto para gestionar una cuenta de dueño como de peregrino.

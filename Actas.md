@@ -177,3 +177,28 @@ Interacción 0
 - Planificación de la iteración 1
 
 Próxima reunión el 24/11/2022 a las 18:30 en la Alu
+
+## 28/11/2022
+Interacción 1
+
+**Presentes:**
+
+- Daniel
+- Angela
+- Mario
+- Guillermo
+- Rodrigo
+
+**Temas discutidos:**
+- Cierre de la Iteración 0 e inicio de la Iteración 1
+- Reajuste de la planificación
+- Planificación de la Iteración 1
+- Agenda del proyecto
+- Reajuste de las tablas de Fases
+- Reparto de trabajo de las Iteraciones
+
+**Temas a discutir:**
+- Desarrollo de las Iteraciones
+- Creación de ramas por Iteraciones
+
+Próxima reunión el 1/12/2022 a las 18:30 en la Alu

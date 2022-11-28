@@ -209,7 +209,7 @@ RF. 4 | Planificación de la   ruta.
 RF. 5 | Añadir comentarios.
 RF. 6 | Análisis de reseñas.
 
-Tabla 1: Requisitos funcionales
+`Tabla 1: Requisitos funcionales`
 
 
 

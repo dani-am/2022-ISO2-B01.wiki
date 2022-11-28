@@ -129,10 +129,380 @@ Se está desarrollando un mismo caso de uso con varias funcionalidades consisten
 ### Elaboración tablas de fase
 A continuación la elaboración de las tablas de las aplicaciones y el proyecto en general:
 
-![Tabla1_Requisitos funcionales](https://user-images.githubusercontent.com/91546381/204329385-b0756ceb-db63-4a79-bfff-3f88edb687e7.JPG)
-![Tabla2_Casos de Uso_Cliente](https://user-images.githubusercontent.com/91546381/204329410-f47adbca-70d1-4a53-a715-6961859ed50c.JPG)
-![Tabla2_Casos de Uso_Servidor](https://user-images.githubusercontent.com/91546381/204329423-e8ca9d32-4f7e-490c-83c1-a57e07736d7e.JPG)
-![Tabla3](https://user-images.githubusercontent.com/91546381/204337779-25acbc20-d36f-4725-92ef-31515396a176.JPG)
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl67
+	{background:white;
+	mso-pattern:black none;}
+.xl68
+	{color:#4472C4;
+	font-weight:700;
+	background:white;
+	mso-pattern:black none;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Req# | Objetivo
+-- | --
+RF. 1 | Registro en la   aplicación.
+RF. 2 | Gestión de datos de   Peregrinos.
+RF. 3 | Visualización de   Ofertas.
+RF. 4 | Planificación de la   ruta.
+RF. 5 | Añadir comentarios.
+RF. 6 | Análisis de reseñas.
+
+Tabla 1: Requisitos funcionales
+
+
+
+</body>
+
+</html>
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl66
+	{border:.5pt solid windowtext;}
+.xl67
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl68
+	{font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl69
+	{background:white;
+	mso-pattern:black none;}
+.xl70
+	{color:#4472C4;
+	font-weight:700;
+	background:white;
+	mso-pattern:black none;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Req#   Servidor | CDU | Prioridad | Requisitos | Análisis | Diseño | Implementación | Pruebas
+-- | -- | -- | -- | -- | -- | -- | --
+RF. 1 | CDU.1 | 1 | 2 | 3 | 7 | 15 | 2
+RF. 2 | CDU.2 | 2 | 2 | 2 | 4 | 13 | 2
+RF. 3 | CDU.3 | 3 | 1 | 1 | 4 | 8 | 2
+RF. 4 | CDU.4 | 4 | 1 | 3 | 4 | 12 | 3
+RF. 5 | CDU.5 | 5 | 2 | 3 | 6 | 14 | 3
+RF. 6 | CDU.6 | 6 | 1 | 1 | 2 | 4 | 1
+
+Tabla 2: Casos de uso,   prioridad y esfuerzo estimado por cada tarea del Servidor |  
+
+
+
+</body>
+
+</html>
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl67
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl68
+	{font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl69
+	{background:white;
+	mso-pattern:black none;}
+.xl70
+	{color:#4472C4;
+	font-weight:700;
+	background:white;
+	mso-pattern:black none;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Req#   Cliente | CDU | Prioridad | Requisitos | Análisis | Diseño | Implementación | Pruebas
+-- | -- | -- | -- | -- | -- | -- | --
+RF. 1 | CDU.1 | 1 | 3 | 2 | 8 | 16 | 3
+RF. 2 | CDU.2 | 2 | 3 | 4 | 7 | 14 | 4
+RF. 3 | CDU.3 | 3 | 1 | 3 | 5 | 12 | 3
+RF. 4 | CDU.4 | 4 | 2 | 3 | 5 | 13 | 4
+RF. 5 | CDU.5 | 5 | 2 | 3 | 8 | 17 | 2
+RF. 6 | CDU.6 | 6 | 1 | 1 | 3 | 6 | 1
+
+Tabla 2: Casos de uso, prioridad y esfuerzo estimado por cada tarea del Peregrino 
+
+
+
+</body>
+
+</html>
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{background:white;
+	mso-pattern:black none;}
+.xl66
+	{font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl67
+	{font-weight:700;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl68
+	{text-align:center;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl69
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl70
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl71
+	{text-align:center;
+	background:white;
+	mso-pattern:black none;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+  | IT0 | IT1 | IT2 | IT3 | IT4 | IT5 | IT6 | IT7 | IT8 | IT9 | IT10 | IT11 | IT12 | ITF
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Coste € | 1000 | 2030 | 2400 | 1656 | 2400 | 1120 | 1728 | 1610 | 2025 | 2016 | 2400 | 630 | 864 | 2000
+Tiempo Horas | 40 | 29 | 32 | 23 | 32 | 16 | 24 | 23 | 27 | 28 | 32 | 9 | 12 |  
+Agenda Semana | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 7
+
+
+
+</body>
+
+</html>
+
 
 ***
 
@@ -155,7 +525,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -205,7 +574,6 @@ td
 	border-bottom:.5pt solid windowtext;
 	border-left:none;}
 -->
-</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">

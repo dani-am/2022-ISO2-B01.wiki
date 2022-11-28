@@ -301,7 +301,7 @@ RF. 4 | CDU.4 | 4 | 1 | 3 | 4 | 12 | 3
 RF. 5 | CDU.5 | 5 | 2 | 3 | 6 | 14 | 3
 RF. 6 | CDU.6 | 6 | 1 | 1 | 2 | 4 | 1
 
-Tabla 2: Casos de uso,   prioridad y esfuerzo estimado por cada tarea del Servidor |  
+`Tabla 2: Casos de uso,   prioridad y esfuerzo estimado por cada tarea del Servidor` 
 
 
 
@@ -393,7 +393,7 @@ RF. 4 | CDU.4 | 4 | 2 | 3 | 5 | 13 | 4
 RF. 5 | CDU.5 | 5 | 2 | 3 | 8 | 17 | 2
 RF. 6 | CDU.6 | 6 | 1 | 1 | 3 | 6 | 1
 
-Tabla 2: Casos de uso, prioridad y esfuerzo estimado por cada tarea del Peregrino 
+`Tabla 2: Casos de uso, prioridad y esfuerzo estimado por cada tarea del Peregrino` 
 
 
 

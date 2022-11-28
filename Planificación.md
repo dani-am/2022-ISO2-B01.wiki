@@ -132,9 +132,99 @@ A continuación la elaboración de las tablas de las aplicaciones y el proyecto 
 ![Tabla1_Requisitos funcionales](https://user-images.githubusercontent.com/91546381/204329385-b0756ceb-db63-4a79-bfff-3f88edb687e7.JPG)
 ![Tabla2_Casos de Uso_Cliente](https://user-images.githubusercontent.com/91546381/204329410-f47adbca-70d1-4a53-a715-6961859ed50c.JPG)
 ![Tabla2_Casos de Uso_Servidor](https://user-images.githubusercontent.com/91546381/204329423-e8ca9d32-4f7e-490c-83c1-a57e07736d7e.JPG)
-![Tabla3](https://user-images.githubusercontent.com/91546381/201991250-d55c60cb-04f8-4944-baba-344bc84e1d42.JPG)
+![Tabla3](https://user-images.githubusercontent.com/91546381/204337779-25acbc20-d36f-4725-92ef-31515396a176.JPG)
 
 ***
 
+### Agenda del Proyecto
+
+Todos los miembros del equipo poseemos las mismas cualidades, por tanto una Iteración se va a desarrollar de forma completa por una de las parejas del equipo y se va a desarrollar de forma concurrente junto con sus homólogo aplicado al servidor, siendo desarrollado por otro grupo del equipo.
+
+De esta forma se podrá compactar el tiempo de desarrollo de las aplicaciones como si solo se estuviera desarrollando una, ajustando un tiempo más razonable y dentro del plazo y mientras dos equipos trabajan el otro descansa, las horas han sido repartidas de forma que todos los equipos trabajen y descansen de forma equitativa.
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
+	{text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl67
+	{text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Angela y Mario | IT1,5,7,11
+-- | --
+Dani y Rodri | IT2,4,8,10
+Yolanda y Guille | IT3,6,9,12
+
+
+
+</body>
+
+</html>
+
 
 ## Iteración 1
+
+
+

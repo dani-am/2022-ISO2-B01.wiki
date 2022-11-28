@@ -1,6 +1,6 @@
 ## Iteración 0
 ### Elicitación de requisitos
-#### Versión 0.1
+#### Versión 0.1.0
 
 Estarían los requisitos de los peregrinos y los de los dueños de hostales, restaurantes, paradas de interés turístico…
 Requisitos de los dueños de negocios:
@@ -47,7 +47,7 @@ PRIORIDADES:
 9. Caso de uso 9, número de peregrinos (y los satisfechos).
 10. Caso de uso 10 de los no funcionales, número de negocios.
 
-#### Versión 0.2
+#### Versión 0.2.0
 
 Considerando una restructuración del contenido del proyecto se ha determinado la limitación de el número de casos de uso a una cantidad más manejable y de contenido más genérico, a los cuales se les añadirán implementaciones deseables en cada una de las distintas aplicaciones del proyecto.
 
@@ -61,7 +61,7 @@ Los nuevos casos de uso del proyecto quedan listados a continuación:
 6. Caso de Uso 6: Planificación de la ruta.
 ### Supuestos de gestión costes/tiempo
 
-#### Versión 0.1
+#### Versión 0.1.0
 Dia 25/10/2022 hora 17:00h
 
 **Supuestos:**
@@ -74,7 +74,7 @@ Dia 25/10/2022 hora 17:00h
 - El resto 35€/h es decir 910€ al mes.
 - No todos sabemos lo mismo y la repartición de tareas queda en manos del jefe.
 
-#### Versión 0.2
+#### Versión 0.2.1
 Dia 03/11/2022
 
 **Supuestos restructurados:**
@@ -92,18 +92,18 @@ En cuanto al número de aplicaciones ha desarrollar para el proyecto se han pres
 
 Una aplicación centrada en las funcionalidades del servidor del proyecto, el cual gestionará y procesará los datos enviados por los clientes de forma que dichos datos sean validados correctamente o se les envíe la respuesta adecuada para cada petición.
 
-Una aplicación dedicada a los clientes del proyecto, los dueños y peregrinos. Se considera que ambos usuarios son muy parecidos a nivel de estructuración de datos y de envío de peticiones, difiriendo en las funcionalidades que ejecutan cada uno.
+Una aplicación dedicada a los clientes del proyecto, los Peregrinos. 
 
 Se está desarrollando un mismo caso de uso con varias funcionalidades consistentes.
 
 1. Registro en la aplicación
-  - Cliente:
-    - Determinar antes del registro si se es peregrino o dueño, de esta forma se podrá usar la misma cuenta tanto para gestionar una cuenta de dueño como de peregrino.
+  - Peregrinos:
+    - Introducción de datos del Usuario que serán enviados a servidor para su comprobación.
   - Servidor:
     - Gestión y procesamiento de la petición del cliente sobre el registro (diferenciando dueños de peregrinos).
-2. Modificación de datos
-  - Cliente:
-    - Gestionar a nivel de cuenta personal datos, añadiendo, eliminando o modificando datos personales. Y en caso de dueños, añadimos la modificación de los negocios.
+2. Gestiones de datos de Perergrinos
+  - Peregrinos:
+    - Gestionar a nivel de cuenta personal datos, añadiendo, eliminando o modificando datos personales.
   - Servidor:
     - Gestionar que la modificación de los datos sea válida y esté dentro de los parámetros aceptados.
 3. Análisis de reseñas
@@ -116,9 +116,9 @@ Se está desarrollando un mismo caso de uso con varias funcionalidades consisten
     - Capacidad para añadir comentarios sobre rutas realizadas u opiniones sobre los negocios visitados junto con un foro que permita a los peregrinos expresar sus opiniones entre ellos.
   - Servidor:
     - Procesar el foro de comentarios de la aplicación y mostrar comentarios de los peregrinos que hayan pasado por un filtro de censura (leve).
-5. Creación de ofertas
+5. Visualización de ofertas
   - Cliente:
-    - Capacidad de crear, modificar y añadir ofertas por parte de los dueños para los peregrinos en rutas concretas.
+    - Capacidad de obtener y considerar ofertas por parte de los peregrinos en rutas concretas.
   - Servidor
     - Procesar y validar la creación y modificación de ofertas y mostrar dichas ofertas a los peregrinos en la pestaña de ofertas.
 6. Planificación de la ruta
@@ -129,9 +129,9 @@ Se está desarrollando un mismo caso de uso con varias funcionalidades consisten
 ### Elaboración tablas de fase
 A continuación la elaboración de las tablas de las aplicaciones y el proyecto en general:
 
-![Tabla1_Requisitos funcionales](https://user-images.githubusercontent.com/91546381/201991184-9f820bf1-84b7-4c5a-a361-8568f396635f.JPG)
-![Tabla2_Casos de Uso_Cliente](https://user-images.githubusercontent.com/91546381/203129204-cf63e560-1b3b-476b-8204-1d226df55d97.JPG)
-![Tabla2_Casos de Uso_Servidor](https://user-images.githubusercontent.com/91546381/203129254-67ebe1a0-90b5-4d17-93b1-294fc71e48ba.JPG)
+![Tabla1_Requisitos funcionales](https://user-images.githubusercontent.com/91546381/204329385-b0756ceb-db63-4a79-bfff-3f88edb687e7.JPG)
+![Tabla2_Casos de Uso_Cliente](https://user-images.githubusercontent.com/91546381/204329410-f47adbca-70d1-4a53-a715-6961859ed50c.JPG)
+![Tabla2_Casos de Uso_Servidor](https://user-images.githubusercontent.com/91546381/204329423-e8ca9d32-4f7e-490c-83c1-a57e07736d7e.JPG)
 ![Tabla3](https://user-images.githubusercontent.com/91546381/201991250-d55c60cb-04f8-4944-baba-344bc84e1d42.JPG)
 
 ***

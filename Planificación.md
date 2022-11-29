@@ -591,6 +591,88 @@ Yolanda y Guille | IT3,6,9,12
 
 </html>
 
+### Asignación de Iteraciones a los Casos de Uso
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl64
+	{text-align:left;
+	border:.5pt solid windowtext;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+IT1 | CD 1 Servidor
+-- | --
+IT2 | CD 1 Peregrino
+IT3 | CD 2 Servidor
+IT4 | CD 2 Peregrino
+IT5 | CD 3 Servidor
+IT6 | CD 3 Peregrino
+IT7 | CD 4 Servidor
+IT8 | CD 4 Peregrino
+IT9 | CD 5 Servidor
+IT10 | CD 5 Peregrino
+IT11 | CD 6 Servidor
+IT12 | CD 6 Peregrino
+
+
+
+</body>
+
+</html>
+
 
 ## Iteración 1
 

@@ -512,6 +512,8 @@ Todos los miembros del equipo poseemos las mismas cualidades, por tanto una Iter
 
 De esta forma se podrá compactar el tiempo de desarrollo de las aplicaciones como si solo se estuviera desarrollando una, ajustando un tiempo más razonable y dentro del plazo y mientras dos equipos trabajan el otro descansa, las horas han sido repartidas de forma que todos los equipos trabajen y descansen de forma equitativa.
 
+En función de las horas necesarias que requiere cada iteración, el número de personas que está trabajando en ella y la cantidad de horas que se trabaja cada día junto con que una iteración nueva comienza en un día nuevo, observamos que la duración de cada Iteración puede redondearse a dos días de trabajo por Iteración. Recordamos que se trabajan dos Iteraciones en paralelo en todo momento.
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"

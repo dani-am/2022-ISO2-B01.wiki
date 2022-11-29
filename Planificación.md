@@ -653,19 +653,18 @@ td
 
 
 
-IT1 | CD 1 Servidor
--- | --
-IT2 | CD 1 Peregrino
-IT3 | CD 2 Servidor
-IT4 | CD 2 Peregrino
-IT5 | CD 3 Servidor
-IT6 | CD 3 Peregrino
-IT7 | CD 4 Servidor
-IT8 | CD 4 Peregrino
-IT9 | CD 5 Servidor
-IT10 | CD 5 Peregrino
-IT11 | CD 6 Servidor
-IT12 | CD 6 Peregrino
+IT1 | CDU 1 Servidor
+IT2 | CDU 1 Peregrino
+IT3 | CDU 2 Servidor
+IT4 | CDU 2 Peregrino
+IT5 | CDU 3 Servidor
+IT6 | CDU 3 Peregrino
+IT7 | CDU 4 Servidor
+IT8 | CDU 4 Peregrino
+IT9 | CDU 5 Servidor
+IT10 | CDU 5 Peregrino
+IT11 | CDU 6 Servidor
+IT12 | CDU 6 Peregrino
 
 
 

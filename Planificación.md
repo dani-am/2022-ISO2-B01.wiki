@@ -675,7 +675,5 @@ IT12 | CDU 6 Peregrino
 </html>
 
 
-## Iteración 1
-
 
 

@@ -32,3 +32,4 @@ _Diagrama de Clases Iteración 1:_
 ![image](https://user-images.githubusercontent.com/91559952/204881513-48cd2f76-88a6-4703-93c7-fc2d476f00b3.png)
 
 
+

@@ -1,4 +1,4 @@
-# Aplicación del peregrino:
+# Aplicación del dueño:
 La iteración 3 ha sido realizada por Yolanda y Guillermo. Según como dicta la planificación, el plazo de realización de la misma ha sido de dos días (2 y 3 de diciembre) aun que ha tenido pequeños cambios el dia 13 de diciembre debido a una confusión con los números en los casos de uso.
 Esta iteración hace referencia al segundo caso de Uso donde se gestiona la modificación de datos sea correcta en la aplicación del servidor mediante una petición.
 

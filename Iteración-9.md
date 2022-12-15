@@ -1,4 +1,4 @@
-# Aplicación Servidor:
+# Aplicación Peregrino:
 La iteración 9 ha sido realizada por Yolanda y Guillermo. Según como dicta la planificación, el plazo de realización el 13 de diciembre.
 Esta iteración hace referencia al quinto caso de Uso que implementa el poder hacer comentarios del usuario en la aplicación servidor. 
 

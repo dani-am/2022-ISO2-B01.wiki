@@ -11,19 +11,19 @@ _Diagrama de Requisitos Iteración 2:_
 
 
 
-## ANÁLISIS
+## Análisis
 
 
-_Diagrama de Caso de Uso Iteración 2:_
-
-
-
-_Diagrama de Comunicación Iteración 1:_
+`Diagrama de Caso de Uso Iteración 2:`
 
 
 
-## DISEÑO
+`Diagrama de Comunicación Iteración 1:`
 
 
-_Diagrama de Clases Iteración 1:_
+
+## Diseño
+
+
+`Diagrama de Clases Iteración 1:`
 

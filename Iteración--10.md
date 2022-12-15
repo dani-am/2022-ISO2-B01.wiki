@@ -21,7 +21,7 @@ En cuanto al desarrollo de las fases de la iteración:
 
 ## Diseño
 
-Al tratarse del peregrino solamente tendremos la capa de Persistencia y la de Dominio. Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. En Dominio, tenemos una clase Aniadir_comentario donde se almacena la información del comentario, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar.
+Al tratarse del peregrino solamente tendremos la capa de Persistencia y la de Dominio. Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. En Dominio, tenemos una clase Comentario donde se almacena la información del comentario, la clase Realizar_Comentario que crea un nuevo comentario a partir de uno almacenado y finalmente la clase Procesar_Petición para enviarla, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar.
 
 `Diagrama de Clases Iteración 10:`
 

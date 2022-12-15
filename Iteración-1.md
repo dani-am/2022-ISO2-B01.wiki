@@ -18,11 +18,11 @@ A la hora de realizar estos diagramas al ser una iteración dirigida a la aplica
 
 ![image](https://user-images.githubusercontent.com/91559952/204880252-0d66314a-60f4-4a61-9f8f-7808371b259c.png)
 
-_Diagrama de Comunicación Iteración 1:_
+`Diagrama de Comunicación Iteración 1:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204880388-8a321c6b-e3ea-4571-976f-777414a69c35.png)
 
-## DISEÑO
+## Diseño
 Al tratarse del Servidor solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Petición donde se almacena la información de registro del nuevo usuario, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 

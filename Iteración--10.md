@@ -5,6 +5,8 @@ Esta iteración hace referencia al quinto caso de Uso que implementa la capacida
 En cuanto al desarrollo de las fases de la iteración:
 ## Requisitos
 
+Este Caso de Uso hace alusión a la capacidad para añadir comentarios sobre rutas realizadas u opiniones sobre los negocios visitados junto con un foro que permita a los peregrinos expresar sus opiniones entre ellos.
+
 `Diagrama de Requisitos Iteración 10:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)

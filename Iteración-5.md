@@ -3,20 +3,20 @@ La iteración 5 ha sido realizada por Angela y Mario. Según como dicta la plani
 Esta iteración hace referencia al tercer caso de Uso donde se gestionan las ofertas.
 
 En cuanto al desarrollo de las fases de la iteración 5:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es el de hacer una gestión de datos en la aplicación del servidor sea porque lo pida el usuario o haya una errata en los datos . 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la información. 
 
-_Diagrama de Requisitos Iteración 5:_
+`Diagrama de Requisitos Iteración 5:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
 
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar este proceso necesitamos que anteriormente el peregrino se haya registrado para poder acceder a esta opción.
 
-_Diagrama de Caso de Uso Iteración 5:_
+`Diagrama de Caso de Uso Iteración 5:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207756579-d3911f99-c761-485a-bf4e-63e73bb299be.png)
 

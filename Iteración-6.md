@@ -3,15 +3,15 @@ La iteración 6 ha sido realizada por Yolanda y Guillermo. Según como dicta la 
 Esta iteración hace referencia al tercer caso de Uso donde se implementa la solicitud de ofertas en la aplicación del cliente. 
 
 En cuanto al desarrollo de las fases de la iteración:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es la solicitud de ofertas en la aplicación. 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la petición del cliente sobre el registro. 
 
-_Diagrama de Requisitos Iteración 6:_
+`Diagrama de Requisitos Iteración 6:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del peregrino tendremos un actor Peregrino. Una Interfaz para procesar las solicitudes de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
 
 _Diagrama de Caso de Uso Iteración 6:_

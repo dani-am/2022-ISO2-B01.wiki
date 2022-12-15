@@ -1,4 +1,4 @@
-# Aplicación Servidor:
+# Aplicación cliente:
 La iteración 2 ha sido realizada por Daniel y Rodrigo. Según como dicta la planificación, el plazo de realización de la misma ha sido de dos días (29 y 30 de noviembre).
 Esta iteración hace referencia al primer caso de Uso que implementa el registro del usuario en la aplicación peregrino. 
 

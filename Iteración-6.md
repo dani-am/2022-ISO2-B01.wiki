@@ -22,12 +22,12 @@ A la hora de realizar estos diagramas al ser una iteración dirigida a la aplica
 
 ![image](https://user-images.githubusercontent.com/116233346/207969878-fa9f0f8d-a4d5-4b18-a39f-105a866081e0.png)
 
-## DISEÑO
+## Diseño
 Al tratarse del peregrino solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Ofertas_Peregrino donde se almacena la información de la oferta que el usuario ha solicitado, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 6:_
+`Diagrama de Clases Iteración 6:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207970149-c583a1d6-54a1-4949-aaef-2d4632199ebd.png)
 

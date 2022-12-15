@@ -3,17 +3,17 @@ La iteración 11 ha sido realizada por Mario y Ángela. Según como dicta la pla
 Esta iteración hace referencia al sexto caso de Uso que implementa las nuevas páginas de reseñas en la aplicación servidor. 
 
 En cuanto al desarrollo de las fases de la iteración:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es de las reseñas en la aplicación. 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la petición del cliente sobre el registro. 
 
-_Diagrama de Requisitos Iteración 11:_
+`Diagrama de Requisitos Iteración 11:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207981514-d674d458-e85a-4358-adf0-c6ea3063392f.png)
-## ANÁLISIS
+## Análisis
 A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación Servidor tendremos un actor Servidor. Una Interfaz para procesar las peticiones de registro de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
 
-_Diagrama de Caso de Uso Iteración 11:_
+`Diagrama de Caso de Uso Iteración 11:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207981408-bb11a4ee-dca8-476e-b100-1336ad3e623e.png)
 

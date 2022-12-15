@@ -27,7 +27,7 @@ Al tratarse del Servidor solamente tendremos la capa de Persistencia y la de Dom
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Petición donde se almacena la información de registro del nuevo usuario, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 1:_
+`Diagrama de Clases Iteración 1:`  
 
 ![image](https://user-images.githubusercontent.com/91559952/204881513-48cd2f76-88a6-4703-93c7-fc2d476f00b3.png)
 

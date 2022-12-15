@@ -15,16 +15,14 @@ El cliente tiene que proporcionar una petición al servidor a través de la cual
 
 `Diagrama de Caso de Uso Iteración 2:`
 
-![2Caso de uso](https://user-images.githubusercontent.com/91546381/207988799-bcdbe72b-ebc2-4f30-a33f-01ef3dd220c1.jpeg)
+![2Caso de uso](https://user-images.githubusercontent.com/91546381/207989164-cf3ca3e5-a8a9-455d-a7e7-d49d97ea6c11.jpeg)
 
 `Diagrama de Comunicación Iteración 2:`
 
-![2Comunicación](https://user-images.githubusercontent.com/91546381/207988805-7c9d8b29-5180-41c8-b13a-aff5e5995935.jpeg)
+![2Comunicación](https://user-images.githubusercontent.com/91546381/207989198-bd03f928-3d68-42df-a1fd-ed3a8106b50a.jpeg)
 
 ## Diseño
 
-
 `Diagrama de Clases Iteración 2:`
 
-![2Caso de interacción](https://user-images.githubusercontent.com/91546381/207988829-bcc37f08-ae3d-4bab-88ea-8645a86e34ef.jpeg)
-
+![2Caso de interacción](https://user-images.githubusercontent.com/91546381/207989171-7e1f9052-e1b6-4148-8de6-15462f0042f0.jpeg)

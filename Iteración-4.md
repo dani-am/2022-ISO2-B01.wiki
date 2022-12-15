@@ -24,3 +24,6 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 
 
 `Diagrama de Clases Iteración 4:`
+
+![WhatsApp Image 2022-12-16 at 00 15 41](https://user-images.githubusercontent.com/91546381/207987046-ea19ac02-97e3-4e6d-8e50-a00bf797453d.jpeg)
+

@@ -3,19 +3,19 @@ La iteración 7 ha sido realizada por Angela y Mario. Según como dicta la plani
 Esta iteración hace referencia al cuarto caso de Uso donde se gestionan los datos introducidos por el cliente, se validan la ruta generada y mostrársela al usuario.
 
 En cuanto al desarrollo de las fases de la iteración 7:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es el de hacer una gestión de datos de la ruta en la aplicación del servidor sea porque lo pida el usuario o haya una errata en los datos . 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la información. 
 
-_Diagrama de Requisitos Iteración 7:_
+`Diagrama de Requisitos Iteración 7:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207972798-28d14018-34c4-4264-ac6d-e01d06889f13.png)
 
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar este proceso necesitamos que anteriormente el peregrino se haya registrado para poder acceder a esta opción.
 
-_Diagrama de Caso de Uso Iteración 7:_
+`Diagrama de Caso de Uso Iteración 7:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207972659-1c27433b-2386-494f-adc2-e478158414f7.png)
 

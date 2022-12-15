@@ -3,22 +3,22 @@ La iteración 8 ha sido realizada por Daniel y Rodrigo. Según como dicta la pla
 Esta iteración hace referencia al cuarto caso de Uso donde se implementa la solicitud de ruta en la aplicación del cliente. 
 
 En cuanto al desarrollo de las fases de la iteración:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es la solicitud de rutas en la aplicación. 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la petición del cliente sobre el registro. 
 
-_Diagrama de Requisitos Iteración 7:_
+`Diagrama de Requisitos Iteración 7:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207976189-a5983f7c-045a-405f-8f65-3725a22536eb.png)
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del peregrino tendremos un actor Peregrino. Una Interfaz para procesar las solicitudes de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
 
-_Diagrama de Caso de Uso Iteración 8:_
+`Diagrama de Caso de Uso Iteración 8:`
 
 
 
-_Diagrama de Comunicación Iteración 6:_
+`Diagrama de Comunicación Iteración 6:`
 
 
 

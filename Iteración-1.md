@@ -11,10 +11,10 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación Servidor tendremos un actor Servidor. Una Interfaz para procesar las peticiones de registro de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
 
-_Diagrama de Caso de Uso Iteración 1:_
+`Diagrama de Caso de Uso Iteración 1:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204880252-0d66314a-60f4-4a61-9f8f-7808371b259c.png)
 

@@ -21,12 +21,12 @@ A la hora de realizar estos diagramas al ser una iteración dirigida a la aplica
 `Diagrama de Comunicación Iteración 9:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207979868-4760a73e-697d-4628-9d8f-bc620625e402.png)
-## DISEÑO
+## Diseño
 Al tratarse del peregrino solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
-En Dominio, tenemos una clase Aniadir_comentario donde se almacena la información delcomentario, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
+En Dominio, tenemos una clase Aniadir_comentario donde se almacena la información del comentario, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 9:_
+`Diagrama de Clases Iteración 9:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207979988-2920d8e3-3ddc-4b42-8163-fb6c25c960c0.png)
 

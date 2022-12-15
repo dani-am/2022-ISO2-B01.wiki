@@ -1,0 +1,33 @@
+# Aplicación del peregrino:
+La iteración 8 ha sido realizada por Daniel y Rodrigo. Según como dicta la planificación, el plazo de realización el 9 de Diciembre .
+Esta iteración hace referencia al tercer caso de Uso donde se implementa la solicitud de ruta en la aplicación del cliente. 
+
+En cuanto al desarrollo de las fases de la iteración:
+## REQUISITOS
+El requisito al que alude este Caso de Uso es la solicitud de rutas en la aplicación. 
+El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la petición del cliente sobre el registro. 
+
+_Diagrama de Requisitos Iteración 7:_
+
+![image](https://user-images.githubusercontent.com/116233346/207976189-a5983f7c-045a-405f-8f65-3725a22536eb.png)
+
+## ANÁLISIS
+A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del peregrino tendremos un actor Peregrino. Una Interfaz para procesar las solicitudes de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
+
+_Diagrama de Caso de Uso Iteración 8:_
+
+
+
+_Diagrama de Comunicación Iteración 6:_
+
+
+
+## DISEÑO
+Al tratarse del peregrino solamente tendremos la capa de Persistencia y la de Dominio. 
+Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
+En Dominio, tenemos una tres clases donde se almacena la información de la oferta que el usuario ha solicitado, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
+
+_Diagrama de Clases Iteración 6:_
+
+![image](https://user-images.githubusercontent.com/116233346/207976561-0c317e90-8465-4dc3-8798-8f91a512d2d6.png)
+

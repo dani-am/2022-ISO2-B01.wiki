@@ -14,20 +14,20 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 ## ANÁLISIS
 A la hora de realizar este proceso necesitamos que anteriormente el peregrino se haya registrado para poder acceder a esta opción.
 
-_Diagrama de Caso de Uso Iteración 3:_
+`Diagrama de Caso de Uso Iteración 3:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207749226-5fde8e3c-9f87-458f-a998-4d9f57640331.png)
 
-_Diagrama de Comunicación Iteración 3:_
+`Diagrama de Comunicación Iteración 3:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207749507-d63a4914-d14b-406c-a02b-92a775d17254.png)
 
-## DISEÑO
+## Diseño
 Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Peticion_Access_Review donde se almacena la información de la  peticion de gestion, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 3:_
+`Diagrama de Clases Iteración 3:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207749663-2cffb12c-fabd-44b8-9cca-47c201bdbef2.png)
 

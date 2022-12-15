@@ -25,7 +25,7 @@ _Diagrama de Comunicación Iteración 3:_
 ## DISEÑO
 Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
-En Dominio, tenemos una clase Peticion_Access_Review donde se almacena la información de la oferta, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
+En Dominio, tenemos una clase Peticion_Access_Review donde se almacena la información de la  peticion de gestion, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
 _Diagrama de Clases Iteración 3:_
 

@@ -12,6 +12,7 @@ El requisito al que alude este Caso de Uso es la gestión de los datos del pereg
 
 ## Análisis
 
+A la hora de realizar este proceso necesitamos que anteriormente el peregrino se haya registrado para poder acceder a esta opción. 
 
 `Diagrama de Caso de Uso Iteración 4:`
 
@@ -24,7 +25,7 @@ El requisito al que alude este Caso de Uso es la gestión de los datos del pereg
 
 ## Diseño
 
-
+Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Dominio. Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. En Dominio, tenemos una clase Gestionar_Datos_Peregrino donde se almacena la información de los datos personales de un peregrino registrado en la aplicación, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar.
 
 `Diagrama de Clases Iteración 4:`
 

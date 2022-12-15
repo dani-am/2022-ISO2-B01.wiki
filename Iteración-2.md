@@ -3,11 +3,11 @@ La iteración 2 ha sido realizada por Daniel y Rodrigo. Según como dicta la pla
 Esta iteración hace referencia al primer caso de Uso que implementa el registro del usuario en la aplicación peregrino. 
 
 En cuanto al desarrollo de las fases de la iteración:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es el registro en la aplicación.
 El cliente tiene que proporcionar una petición al servidor a través de la cual envía sus datos personales.
 
-_Diagrama de Requisitos Iteración 2:_
+`Diagrama de Requisitos Iteración 2:`
 
 
 

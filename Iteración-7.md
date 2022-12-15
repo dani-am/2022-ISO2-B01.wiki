@@ -25,7 +25,7 @@ _Diagrama de Comunicación Iteración 7:_
 ## DISEÑO
 Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
-En Dominio, tenemos una clase Validacion_modificacion_ofertas donde se almacena la información de la oferta, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
+En Dominio, tenemos una clase Peticion_New_Ruta donde se almacena la información de la oferta, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
 _Diagrama de Clases Iteración 7:_
 

@@ -27,6 +27,6 @@ Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Domin
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Peticion_New_Ruta donde se almacena la información de la oferta, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 7:_
+`Diagrama de Clases Iteración 7:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207973397-55641b0b-e811-4701-bbbd-ae2b4be06d15.png)

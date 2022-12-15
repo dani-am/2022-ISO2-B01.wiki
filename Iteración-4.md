@@ -13,10 +13,12 @@ El requisito al que alude este Caso de Uso es la gestión de los datos del pereg
 
 `Diagrama de Caso de Uso Iteración 4:`
 
+![4Usos](https://user-images.githubusercontent.com/91546381/207989565-5dbffd8b-b18d-4d76-a197-9a69f587223c.jpeg)
 
 
 `Diagrama de Comunicación Iteración 4:`
 
+![4Comunicación](https://user-images.githubusercontent.com/91546381/207989553-53e2ca47-a3fe-4410-9c51-1ed9a840c726.jpeg)
 
 ## Diseño
 
@@ -24,4 +26,5 @@ El requisito al que alude este Caso de Uso es la gestión de los datos del pereg
 
 `Diagrama de Clases Iteración 4:`
 
+![4Clases](https://user-images.githubusercontent.com/91546381/207989548-4efd94ee-d830-4a0d-a1dd-f828e704b71d.jpeg)
 

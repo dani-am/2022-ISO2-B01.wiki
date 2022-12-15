@@ -23,6 +23,10 @@ El cliente tiene que proporcionar una petición al servidor a través de la cual
 
 ## Diseño
 
+Al tratarse del Peregrino solamente tendremos la capa de Persistencia y la de Dominio. 
+Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
+En Dominio, tenemos una clase Petición_Reg_Peregrino donde se almacena la información de registro del nuevo usuario, después esa petición se envía al Servidor para que este procese dichos datos. Si todo es correcto conectaríamos con el Agente para almacenar. 
+
 `Diagrama de Clases Iteración 2:`
 
 ![2Caso de interacción](https://user-images.githubusercontent.com/91546381/207989171-7e1f9052-e1b6-4148-8de6-15462f0042f0.jpeg)

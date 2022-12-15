@@ -1,6 +1,6 @@
 # Aplicación cliente:
 La iteración 12 ha sido realizada por Yolanda y Guillermo. Según como dicta la planificación, se realizó el 14 de diciembre.
-Esta iteración hace referencia al sexto caso de Uso que implementa las reseñas que pueda puntuar,crear o modificiar el usuario en la aplicación peregrino. 
+Esta iteración hace referencia al sexto caso de Uso que implementa las reseñas que pueda puntuar, crear o modificar el usuario en la aplicación peregrino. 
 
 En cuanto al desarrollo de las fases de la iteración:
 ## Requisitos

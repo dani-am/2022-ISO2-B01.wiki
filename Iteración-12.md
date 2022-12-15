@@ -3,22 +3,22 @@ La iteración 12 ha sido realizada por Yolanda y Guillermo. Según como dicta la
 Esta iteración hace referencia al sexto caso de Uso que implementa las reseñas que pueda puntuar,crear o modificiar el usuario en la aplicación peregrino. 
 
 En cuanto al desarrollo de las fases de la iteración:
-## REQUISITOS
+## Requisitos
 El requisito al que alude este Caso de Uso es el registro en la aplicación.
 El cliente tiene que proporcionar una petición al servidor a través de la cual envía sus datos personales.
 
-_Diagrama de Requisitos Iteración 12:_
+`Diagrama de Requisitos Iteración 12:`
 ![image](https://user-images.githubusercontent.com/116233346/207982859-e9da10ae-bc8a-4296-9946-50f5ab5ac01a.png)
 
-## ANÁLISIS
+## Análisis
 Para que el usuario pueda acceder a estas implementaciones deberá haberse registrado como peregrino primero.
 
-_Diagrama de Caso de Uso Iteración 12:_
+`Diagrama de Caso de Uso Iteración 12:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207983289-012e6bcb-1dd3-4f1a-9220-61ee7f633ffb.png)
 
 
-_Diagrama de Comunicación Iteración 12:_
+`Diagrama de Comunicación Iteración 12:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207983325-015ff83e-9cba-4d26-b811-a00a07d93fde.png)
 

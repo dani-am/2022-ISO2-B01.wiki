@@ -9,7 +9,7 @@ El cliente tiene que proporcionar una petición al servidor a través de la cual
 
 `Diagrama de Requisitos Iteración 2:`
 
-
+![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
 ## Análisis
 

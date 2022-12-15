@@ -20,15 +20,15 @@ A la hora de realizar este proceso necesitamos que anteriormente el peregrino se
 
 ![image](https://user-images.githubusercontent.com/116233346/207756579-d3911f99-c761-485a-bf4e-63e73bb299be.png)
 
-_Diagrama de Comunicación Iteración 5:_
+`Diagrama de Comunicación Iteración 5:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207756838-5abe56a0-ecb3-4dd8-99bb-bac8325ae7a8.png)
 
-## DISEÑO
+## Diseño
 Al tratarse del dueño solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos una clase Validacion_modificacion_ofertas donde se almacena la información de la oferta, después esa petición se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 5:_
+`Diagrama de Clases Iteración 5:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207756929-4f401555-dcc1-4948-bb0b-654b8639f8dc.png)

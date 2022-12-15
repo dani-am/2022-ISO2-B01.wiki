@@ -11,7 +11,7 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
-## ANÁLISIS
+## Análisis
 A la hora de realizar este proceso necesitamos que anteriormente el peregrino se haya registrado para poder acceder a esta opción.
 
 `Diagrama de Caso de Uso Iteración 3:`

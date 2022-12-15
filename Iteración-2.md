@@ -13,6 +13,8 @@ El cliente tiene que proporcionar una petición al servidor a través de la cual
 
 ## Análisis
 
+A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación Peregrino tendremos un actor Usuario. Una Interfaz para procesar los envíos de peticiones de registro de los peregrinos que acaban almacenándose, si el proceso servidor tiene éxito, en la base de datos de las credenciales como nuevo usuario.
+
 `Diagrama de Caso de Uso Iteración 2:`
 
 ![2Caso de uso](https://user-images.githubusercontent.com/91546381/207989164-cf3ca3e5-a8a9-455d-a7e7-d49d97ea6c11.jpeg)

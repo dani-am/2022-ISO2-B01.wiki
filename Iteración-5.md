@@ -1,5 +1,5 @@
 # Aplicación del servidor:
-La iteración 5 ha sido realizada por Angela y Mario. Según como dicta la planificación, el plazo de realización se estructuro sin problemas del día 4 al 6 de diciembre.
+La iteración 5 ha sido realizada por Angela y Mario. Según como dicta la planificación, el plazo de realización se estructuró sin problemas del día 4 al 6 de diciembre.
 Esta iteración hace referencia al tercer caso de Uso donde se gestionan las ofertas.
 
 En cuanto al desarrollo de las fases de la iteración 5:
@@ -8,6 +8,8 @@ El requisito al que alude este Caso de Uso es el de hacer una gestión de datos 
 El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la información. 
 
 _Diagrama de Requisitos Iteración 5:_
+
+![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
 
 

@@ -4,8 +4,7 @@ Esta iteración hace referencia al tercer caso de Uso que implementa la gestión
 
 En cuanto al desarrollo de las fases de la iteración:
 ## Requisitos
-El requisito al que alude este Caso de Uso es la gestión de los datos del peregrino. 
-El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar la petición del cliente sobre la gestión. 
+El requisito al que alude este Caso de Uso es la gestión de los datos del peregrino. Gestionar a nivel de cuenta personal datos, añadiendo, eliminando o modificando datos personales.
 
 `Diagrama de Requisitos Iteración 4:`
 
@@ -18,12 +17,11 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 
 `Diagrama de Comunicación Iteración 4:`
 
-![WhatsApp Image 2022-12-16 at 00 16 50](https://user-images.githubusercontent.com/91546381/207987313-a076a569-85c6-420c-97a1-52a0b7ee75b3.jpeg)
 
 ## Diseño
 
 
+
 `Diagrama de Clases Iteración 4:`
 
-![WhatsApp Image 2022-12-16 at 00 15 41](https://user-images.githubusercontent.com/91546381/207987046-ea19ac02-97e3-4e6d-8e50-a00bf797453d.jpeg)
 

@@ -17,16 +17,16 @@ A la hora de realizar estos diagramas al ser una iteración dirigida a la aplica
 
 ![image](https://user-images.githubusercontent.com/116233346/207981408-bb11a4ee-dca8-476e-b100-1336ad3e623e.png)
 
-_Diagrama de Comunicación Iteración 11:_
+`Diagrama de Comunicación Iteración 11:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207981635-b8acb043-52c3-4e65-a0a2-599a0d417f26.png)
 
-## DISEÑO
+## Diseño
 Al tratarse del Servidor solamente tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
 En Dominio, tenemos un conjunto de clases donde se almacena la información de la nueva reseña, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
-_Diagrama de Clases Iteración 11:_
+`Diagrama de Clases Iteración 11:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207981770-1e21b5d7-5ee4-4f87-a800-a72150afd61c.png)
 

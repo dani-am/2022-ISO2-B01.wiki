@@ -18,7 +18,7 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 
 `Diagrama de Comunicación Iteración 4:`
 
-
+![WhatsApp Image 2022-12-16 at 00 16 50](https://user-images.githubusercontent.com/91546381/207987313-a076a569-85c6-420c-97a1-52a0b7ee75b3.jpeg)
 
 ## Diseño
 

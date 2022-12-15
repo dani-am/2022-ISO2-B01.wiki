@@ -14,11 +14,11 @@ El servidor por tanto tiene que implementar la funcionalidad de gestionar y proc
 ## Análisis
 A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del peregrino tendremos un actor Peregrino. Una Interfaz para procesar las solicitudes de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
 
-_Diagrama de Caso de Uso Iteración 6:_
+`Diagrama de Caso de Uso Iteración 6:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207969833-08cddb95-3dd9-429b-bc1a-01f53daef769.png)
 
-_Diagrama de Comunicación Iteración 6:_
+`Diagrama de Comunicación Iteración 6:`
 
 ![image](https://user-images.githubusercontent.com/116233346/207969878-fa9f0f8d-a4d5-4b18-a39f-105a866081e0.png)
 

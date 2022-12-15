@@ -1,6 +1,6 @@
 # Aplicación cliente:
-La iteración 11 ha sido realizada por Daniel y Rodrigo. Según como dicta la planificación, se realizó el 14 de diciembre.
-Esta iteración hace referencia al sexto caso de Uso que implementa las reseñas que pueda puntuar, crear o modificar el usuario en la aplicación servidor. 
+La iteración 10 ha sido realizada por Daniel y Rodrigo. Según como dicta la planificación, se realizó el 12 de diciembre.
+Esta iteración hace referencia al quinto caso de Uso que implementa la capacidad para añadir comentarios sobre rutas realizadas u opiniones sobre los negocios visitados junto con un foro que permita a los peregrinos expresar sus opiniones entre ellos.
 
 En cuanto al desarrollo de las fases de la iteración:
 ## Requisitos

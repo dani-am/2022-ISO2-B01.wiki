@@ -1,6 +1,6 @@
 # Aplicación del peregrino:
 La iteración 8 ha sido realizada por Daniel y Rodrigo. Según como dicta la planificación, el plazo de realización el 9 de Diciembre .
-Esta iteración hace referencia al tercer caso de Uso donde se implementa la solicitud de ruta en la aplicación del cliente. 
+Esta iteración hace referencia al cuarto caso de Uso donde se implementa la solicitud de ruta en la aplicación del cliente. 
 
 En cuanto al desarrollo de las fases de la iteración:
 ## REQUISITOS

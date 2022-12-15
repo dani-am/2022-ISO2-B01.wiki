@@ -13,12 +13,14 @@ En cuanto al desarrollo de las fases de la iteración:
 
 `Diagrama de Caso de Uso Iteración 10:`
 
-
+![10uso](https://user-images.githubusercontent.com/91546381/207990352-725805f5-253e-47b3-9d25-a660f611c8f1.jpeg)
 
 `Diagrama de Comunicación Iteración 10:`
 
-
+![10comunicacion](https://user-images.githubusercontent.com/91546381/207990378-f3766a78-f7c2-4c1d-8b2d-d7a422aaa254.jpeg)
 
 ## Diseño
 
 `Diagrama de Clases Iteración 10:`
+
+![10clases](https://user-images.githubusercontent.com/91546381/207990360-26e60ec4-df91-4d95-ac46-a37a29d439be.jpeg)

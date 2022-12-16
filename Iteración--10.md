@@ -13,6 +13,8 @@ Este Caso de Uso hace alusión a la capacidad para añadir comentarios sobre rut
 
 ## Análisis
 
+A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación Peregrino tendremos un actor Peregrino. Una Interfaz para procesar las peticiones de realizar comentarios que acaban almacenándose, si el proceso tiene éxito, en la base de datos de la aplicación.
+
 `Diagrama de Caso de Uso Iteración 10:`
 
 ![10uso](https://user-images.githubusercontent.com/91546381/207990352-725805f5-253e-47b3-9d25-a660f611c8f1.jpeg)

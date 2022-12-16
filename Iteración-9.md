@@ -4,15 +4,15 @@ Esta iteración hace referencia al quinto caso de Uso que implementa el poder ha
 
 En cuanto al desarrollo de las fases de la iteración:
 ## Requisitos
-El requisito al que alude este Caso de Uso es el registro en la aplicación. 
-El servidor por tanto tiene que implementar la funcionalidad de gestionar y procesar el cliente del cliente sobre el registro. 
+
+Esta iteración cubre los requisitos de procesar el foro de comentarios de la aplicación y mostrar comentarios de los peregrinos que hayan pasado por un filtro de censura (leve).
 
 `Diagrama de Requisitos Iteración 9:`
 
 ![image](https://user-images.githubusercontent.com/91559952/204878503-a366150d-3d5f-41d4-8ba7-1ceb49331b4a.png)
 
 ## Análisis
-A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del peregrino tendremos un actor peregrino. Una Interfaz para procesar los comentarios de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de las credenciales como nuevo usuario.
+A la hora de realizar estos diagramas al ser una iteración dirigida a la aplicación del Servidor tendremos un actor Servidor. Una Interfaz para procesar los comentarios de los peregrinos que acaban almacenándose, si el proceso tiene éxito, en la base de datos de la aplicación.
 
 `Diagrama de Caso de Uso Iteración 9:`
 

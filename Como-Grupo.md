@@ -206,6 +206,46 @@ IT | VERSIÓN | COMPONENTE | VERSIÓN | CLASES | VERSIÓN
 </html>
 
 
+A lo largo de todo el proyecto nos hemos percatado de lo complejo y laborioso que es la dirección y planificación de un Proyecto Software en la realidad además de ser complejo en su desarrollo. Desde el principio nos hemos encontrado trabas y dificultades que hemos intentado subsanar durante el desarrollo del proyecto según nos íbamos formando como Ingenieros, percatándonos de los errores cometidos durante las primeras etapas e iteraciones del Proyecto, dándonos cuenta de que había mejores formas de organizarnos y planificar nuestro trabajo.
+
+Hemos aprendido a cómo se deberían reutilizar los recursos ya desarrollados en la aplicación y a cómo gestionar mejor, tanto nuestro tiempo de trabajo como nuestra organización a nivel de desarrollo.
+
+Nos hemos percatado de todas las malas decisiones realizadas a lo largo de la práctica y hemos aprendido al final el cómo podríamos haber evitado muchos de los obstáculos que se nos han presentado, aunque a lo largo del desarrollo en GitHub y el control del versionado, queda reflejado las correcciones realizadas a última hora al darnos cuenta de estos fallos.
+
+Somos conscientes de que muchas de las iteraciones desarrolladas podrían haberse hecho de formas más óptimas. Sin embargo, finalmente hemos decidido dejar la práctica cerrada de la mejor forma posible que hemos considerado considerándola más como una forma de aprendizaje de nuestros propios errores que como un proyecto inacabado por falta de tiempo o de trabajo y esperamos que este aprendizaje quede reflejado en nuestras acciones y decisiones futuras.
+
+## Individualmente
+### Daniel
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+### Guillermo
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+### Ángela
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+### Mario
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+### Rodrigo
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+### Yolanda
+#### Nota crítica
+
+#### ¿En qué he mejorado como ingeniero de Software?
+
+
 
 
 

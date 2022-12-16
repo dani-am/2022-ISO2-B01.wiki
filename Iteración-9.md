@@ -25,7 +25,7 @@ A la hora de realizar estos diagramas al ser una iteración dirigida a la aplica
 ## Diseño
 Al tratarse del Servidor tendremos la capa de Persistencia y la de Dominio. 
 Dentro de la de Persistencia está el Agente que actuará como la Base de Datos de nuestra aplicación. 
-En Dominio, tenemos una clase Aniadir_comentario donde se almacena la información del comentario, después esa petición  se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
+En Dominio, tenemos una clase Aniadir_comentario donde se almacena la información del comentario, después ese comentario pasa por un nivel leve de censura en la clase Gestionar_Comentarios, cuando se ha determinado que el comentario es correcto se envía la petición, la cual se almacena y se procesa para ver su verificación. Si todo es correcto conectaríamos con el Agente para almacenar. 
 
 `Diagrama de Clases Iteración 9:`
 

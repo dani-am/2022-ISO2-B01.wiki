@@ -29,6 +29,7 @@ En Dominio, tenemos una clase Aniadir_comentario donde se almacena la informaci√
 
 `Diagrama de Clases Iteraci√≥n 9:`
 
-![image](https://user-images.githubusercontent.com/116233346/207979988-2920d8e3-3ddc-4b42-8163-fb6c25c960c0.png)
+![WhatsApp Image 2022-12-16 at 01 27 10](https://user-images.githubusercontent.com/91546381/207994564-f534bfe1-0326-4da6-bc63-07cdd34dc487.jpeg)
+
 
 

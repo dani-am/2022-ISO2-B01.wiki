@@ -397,10 +397,6 @@ RF. 6 | CDU.6 | 6 | 1 | 1 | 3 | 6 | 1
 
 
 
-</body>
-
-</html>
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -414,6 +410,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Usuario/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -448,40 +445,40 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{background:white;
 	mso-pattern:black none;}
-.xl66
+.xl64
 	{font-weight:700;
 	text-align:center;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl65
+	{font-weight:700;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl66
+	{text-align:center;
 	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:black none;}
 .xl67
-	{font-weight:700;
-	border:.5pt solid windowtext;
+	{text-align:center;
 	background:white;
 	mso-pattern:black none;}
 .xl68
-	{text-align:center;
-	border:.5pt solid windowtext;
-	background:white;
-	mso-pattern:black none;}
-.xl69
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:black none;}
-.xl70
+.xl69
 	{text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
-	background:white;
-	mso-pattern:black none;}
-.xl71
-	{text-align:center;
 	background:white;
 	mso-pattern:black none;}
 -->
@@ -491,17 +488,18 @@ td
 
 
 
-  | IT0 | IT1 | IT2 | IT3 | IT4 | IT5 | IT6 | IT7 | IT8 | IT9 | IT10 | IT11 | IT12 | ITF
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Coste € | 1000 | 2030 | 2400 | 1656 | 2400 | 1120 | 1728 | 1610 | 2025 | 2016 | 2400 | 630 | 864 | 2000
-Tiempo Horas | 40 | 29 | 32 | 23 | 32 | 16 | 24 | 23 | 27 | 28 | 32 | 9 | 12 |  
-Agenda Semana | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 7
+  | IT0 | IT1 | IT2 | IT3 | IT4 | IT5 | IT6 | IT7 | IT8 | IT9 | IT10 | IT11 | IT12 | ITF | TOTAL
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Coste € | 1000 | 2030 | 2400 | 1656 | 2400 | 1120 | 1728 | 1610 | 2025 | 2016 | 2400 | 630 | 864 | 2000 | 23879
+Tiempo Horas | 40 | 29 | 32 | 23 | 32 | 16 | 24 | 23 | 27 | 28 | 32 | 9 | 12 |   | 327
+Agenda Semana | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 7 |  
 
 
 
 </body>
 
 </html>
+
 
 
 ***

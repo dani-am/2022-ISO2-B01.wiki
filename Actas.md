@@ -202,3 +202,22 @@ Interacción 1
 - Creación de ramas por Iteraciones
 
 Próxima reunión el 1/12/2022 a las 18:30 en la Alu
+
+## 21/12/2022
+Interacción Final
+
+**Presentes:**
+
+- Daniel
+- Angela
+- Mario
+- Guillermo
+- Rodrigo
+- Yolanda
+
+**Temas discutidos:**
+- Cierre de la Iteración Final
+- Cierre de los proyectos de Maven
+- Finalización del proyecto
+
+

@@ -222,8 +222,15 @@ Somos conscientes de que muchas de las iteraciones desarrolladas podrían habers
 
 ### Guillermo
 #### Nota crítica
-
+Aunque considero que nuestro proyecto ha sido, parcialmente, un conjunto de dificultades resueltas con complicación, creo que nos calificaría con un 5 por el esfuerzo y el aprendizaje que ha supuesto este laboratorio, lo hemos trabajado muchísimo enfrentándonos a error tras error.
 #### ¿En qué he mejorado como ingeniero de Software?
+Pensando seriamente mi evolución como Ingeniero Software durante el transcurso de la asignatura, creo que mi forma de pensar acerca del desarrollo de los proyectos ha cambiado completamente.
+
+La forma que tenía de analizar problemas y de enfrentarme a ellos a pasado a ser mucho más organizado y planificado que antes, que solo me enfrentaba a la pantalla de codificación y a resolver conflictos.
+
+Creo que el trabajo en equipo tan intenso y tan centrado en la colaboración me ha hecho evolucionar tanto como ingeniero al igual que como persona, tener que colaborar de forma semanal y organizarse entre tantas personas ha provocado un gran cambio en mi perspectiva de trabajo, aunque eso haya provocado muchos conflictos al inicio y haya influenciado en arrastrar el inicio del proyecto. Sin embargo, considero que esta colaboración ha sido muy formativa y positiva en nuestra esducación como ingenieros.
+
+Finalmente, considero que, aunque el proyecto, personalmente, se me a quedado muy grande y no hemos podido finalizarlo de forma completa y se ha decidido cerrarlo de la forma más digna posible, he aprendido mucho con el desarrollo de estas prácticas al igual que he sufrido mucho (en sentido positivo) con los errores cometidos durante la misma de los que espero haber aprendido y haberme desarrollado como Ingeniero, siendo, al menos, un poquito mejor que cuando empezamos la asignatura. 
 
 ### Ángela
 #### Nota crítica

@@ -591,6 +591,9 @@ Yolanda y Guille | IT3,6,9,12
 </body>
 
 </html>
+Sabiendo las iteraciones que corresponde a cada grupo junto con es esfuerzo en cada fase: 
+
+![image](https://user-images.githubusercontent.com/116233346/208909809-f20a653c-f292-4049-8c5e-d52c41f8e549.png)
 
 ### Asignación de Iteraciones a los Casos de Uso
 

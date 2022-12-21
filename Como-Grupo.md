@@ -228,15 +228,19 @@ Pensando seriamente mi evolución como Ingeniero Software durante el transcurso 
 
 La forma que tenía de analizar problemas y de enfrentarme a ellos a pasado a ser mucho más organizado y planificado que antes, que solo me enfrentaba a la pantalla de codificación y a resolver conflictos.
 
-Creo que el trabajo en equipo tan intenso y tan centrado en la colaboración me ha hecho evolucionar tanto como ingeniero al igual que como persona, tener que colaborar de forma semanal y organizarse entre tantas personas ha provocado un gran cambio en mi perspectiva de trabajo, aunque eso haya provocado muchos conflictos al inicio y haya influenciado en arrastrar el inicio del proyecto. Sin embargo, considero que esta colaboración ha sido muy formativa y positiva en nuestra esducación como ingenieros.
+Creo que el trabajo en equipo tan intenso y tan centrado en la colaboración me ha hecho evolucionar tanto como ingeniero al igual que como persona, tener que colaborar de forma semanal y organizarse entre tantas personas ha provocado un gran cambio en mi perspectiva de trabajo, aunque eso haya provocado muchos conflictos al inicio y haya influenciado en arrastrar el inicio del proyecto. Sin embargo, considero que esta colaboración ha sido muy formativa y positiva en nuestra educación como ingenieros.
 
-Finalmente, considero que, aunque el proyecto, personalmente, se me a quedado muy grande y no hemos podido finalizarlo de forma completa y se ha decidido cerrarlo de la forma más digna posible, he aprendido mucho con el desarrollo de estas prácticas al igual que he sufrido mucho (en sentido positivo) con los errores cometidos durante la misma de los que espero haber aprendido y haberme desarrollado como Ingeniero, siendo, al menos, un poquito mejor que cuando empezamos la asignatura. 
+Finalmente, considero que, aunque el proyecto, personalmente, se me ha quedado muy grande y no hemos podido finalizarlo de forma completa y se ha decidido cerrarlo de la forma más digna posible, he aprendido mucho con el desarrollo de estas prácticas al igual que he sufrido mucho (en sentido positivo) con los errores cometidos durante la misma de los que espero haber aprendido y haberme desarrollado como Ingeniero, siendo, al menos, un poquito mejor que cuando empezamos la asignatura. 
 
 ### Ángela
 #### Nota crítica
-
+Desde mi punto de vista, creo que nos ha faltado cooperación y dedicación como grupo. A pesar de ello, hemos sabido enfrentarnos al problema e intentar conseguir el objetivo de la mejor forma posible. Nos calificaría con un 5 porque no hemos conseguido lograr todos los puntos propuestos, pero si hemos invertido esfuerzo y tiempo en ello.
+Este laboratorio en específico ha sido un gran reto y solucionando error tras error, nos hemos ido acercando cada vez más a lo que suponer ser un ingeniero Software.
 #### ¿En qué he mejorado como ingeniero de Software?
-
+Más que mejorar, me he dado cuenta de lo que supone realmente ser un ingeniero Software. Antes de entrar a clase el primer día, la mayoría entre ellos yo, no veía tan próximo el momento en el que en vez de entregar una práctica en Aula Virtual, tuviéramos que entregar un proyecto real.
+Cada sesión ha sido un aprendizaje más, pero la última sesión en la que nos dimos cuenta de lo que significaba todo lo que habíamos hecho, fue la clave. 
+Con respecto a trabajar en grupo, ha sido todo un reto. Toda la parte de organizarse, sacar tiempo semanal, tener en cuenta la disponibilidad de cada persona, todo ha sido intenso pero ha merecido la pena. En mi opinión, ha significado ir acostumbrándose a esos ambientes y empezando a fomentar la colaboración.
+Para finalizar, hemos tenido baches durante el camino, que han repercutido al final de la práctica, pero hemos aprendido muchísimo de ellos y de la asignatura. Me considero bastante mejor ingeniera Software que al principio y sé que todavía me queda mucho por aprender. Hemos intentado entregar la práctica lo mejor posible y reflejar el esfuerzo de estas semanas como grupo.
 ### Mario
 #### Nota crítica
 

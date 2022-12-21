@@ -9,5 +9,5 @@ La completitud funcional en la que un conjunto de funciones cubre todas las tare
 **Confidencialidad**
 Es la propiedad de la información, por la que se garantiza que está accesible únicamente a personal autorizado a acceder a dicha información. Esto lo he conseguido gracias a la clase Agente y al uso de un Login donde ninguna función puede ser vista por otra persona que no sea usuario de la aplicación, y solo en el caso exclusivo de que el peregrino correspondiente se puede ver alguna información de este mismo debido a que ha puntuado o dejado una reseña o ha hecho un comentario.
 
-**Mantenibilidad **
+**Mantenibilidad**
 Esta es la cualidad de la gestión de calidad más ardua y que mas problemas nos ha dado debido a erratas humanas o problemas con el entendimiento con el usuario, debido a que la mantenibilidad es la modificación de un producto de software después de la entrega, para corregir errores, mejorar el rendimiento, u otros atributos. Esto es un factor decisivo en nuestro programa que debe de ser trabajado día a día para asegurar un largo ciclo de vida.

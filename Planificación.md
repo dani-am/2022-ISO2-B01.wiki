@@ -578,6 +578,7 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
+![image](https://user-images.githubusercontent.com/116233346/208903276-334785a1-5c30-4d9d-b734-1c455ca10a03.png)
 
 
 Angela y Mario | IT1,5,7,11
@@ -650,9 +651,6 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
-
-![image](https://user-images.githubusercontent.com/116233346/208903276-334785a1-5c30-4d9d-b734-1c455ca10a03.png)
-
 
 IT# | CDU#
 -- | --

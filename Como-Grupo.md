@@ -264,8 +264,10 @@ El mayor cambio que he notado es la manera de enfrentar los problemas ya que ant
 Para finalizar, creo que a lo largo del proyecto una de los retos que no hemos conseguido superar ha sido el trabajo en grupo, que al no conocernos muchos de nosotros el trabajo tan intenso en conjunto que requeria este proyecto nos ha venido un poco grande. Pero, aun asi hemos ido superando todos los baches que nos hemos ido encontrandonos de mejor manera que hemos podido, esto es lo que nos ha hecho mejores ingenieros del Software aunque aun nos queda muchisimo por mejorar.
 ### Rodrigo
 #### Nota crítica
+Aunque es cierto que nuestro proyecto ha resultado ser un cumulo de "golpes" contra una pared tras otra, considero que hemos podido aprender bastante de dichas complicaciones que hemos tenido por el camino y, por ello considero que este proyecto podría ser calificado con algo más de un cinco.
 
 #### ¿En qué he mejorado como ingeniero de Software?
+Particularmente, creo haber mejorado significativamente en el ámbito de trabajo en equipo a la hora de realizar proyectos, coordinarme con los propios compañeros del proyecto y, en general, a la hora de comunicarme con los demás miembros involucrados en proyectos en los que esté trabajando. Además, considero que este proyecto me ha ayudado un poco más en mi evolución como ingeniero, al igual que tantos otros lo han hecho anteriormente y, tantos otros lo harán en el futuro, debido a que siempre queda margen para la mejora en esta rama de la ingeniería, particularmente, creo que me ha ayudado en la capacidad que he adquirido para poder adaptarme a las adversidades que pueden ir apareciendo por el camino (retrasos, fallos inesperados, etc) y que, pueden incluso llegar a hundir por completo un proyecto en su totalidad. 
 
 ### Yolanda
 #### Nota crítica

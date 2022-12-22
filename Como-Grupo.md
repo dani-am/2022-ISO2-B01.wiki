@@ -217,8 +217,13 @@ Somos conscientes de que muchas de las iteraciones desarrolladas podrían habers
 ## Individualmente
 ### Daniel
 #### Nota crítica
-
+Como grupo creo que nos ha faltado un punto de comunicación y colaboración en la primera parte del proyecto, cosa que hemos sufrido al final. Final que considero que hemos acabado de mejor manera. Al no parecerse tanto a los trabajos normalmente mandados por la universidad nos hizo confiarnos, aunque creo que si tuviéramos que volver a hacer ahora un proyecto igual lo haríamos bastante bien pues hemos aprendido y mucho de nuestros errores.
 #### ¿En qué he mejorado como ingeniero de Software?
+Es la primera vez que me he "sentido" mas o menos un Ingeniero, ya que no es la típica práctica de carrera que se centra en programar, habiéndome enseñado desde otros puntos de vista cómo se crea un Software (a pequeña escala).
+La mentalidad "Es tu diseño, es tu decisión" me ha gustado mucho en la práctica pues me ha obligado a tomar decisiones las cuales podrían tener un impacto grande en el desarrollo, dándome una idea de cómo pueden ser las cosas ahí fuera.
+Creo que lo que más se me ha quedado en la cabeza es que la organización es la clave para todo proyecto. Vale más sufrir al principio y dejar todo bien atado a ir sin una dirección fija, pues en un futuro uno se ahorrará bastantes disgustos.
+Creía que sabía trabajar en grupo, pero después de este proyecto, creo que aún tengo que mejorar un poco, por lo que me deja al final un poco de mal sabor de boca en cómo he acabado el mismo.
+Lo bueno del trabajo es que te va pegando cada guantazo con cada mala decisión que tomas, que los errores que cometes se te quedan en la cabeza para no cometerlos en un futuro.
 
 ### Guillermo
 #### Nota crítica

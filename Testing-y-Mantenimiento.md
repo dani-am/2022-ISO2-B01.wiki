@@ -2,7 +2,9 @@
 Codificado por:
 * Yolanda Galván.
 * Guillermo Cubero.
+
 Testeado por:
+
 * Mario Serrano.
 * Ángela Guijón.
 
@@ -11,7 +13,9 @@ Testeado por:
 Codificado por:
 * Mario Serrano.
 * Ángela Guijón.
+
 Testeado por:
+
 * Daniel Aguado.
 * Rodrigo Gómez.
 
@@ -21,7 +25,9 @@ Testeado por:
 Codificado por:
 * Daniel Aguado.
 * Rodrigo Gómez.
+
 Testeado por:
+
 * Yolanda Galván.
 * Guillermo Cubero.
 

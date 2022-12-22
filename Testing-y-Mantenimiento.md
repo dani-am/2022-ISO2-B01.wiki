@@ -8,6 +8,7 @@ Desarrollado por:
 Desarrollado por:
 * Mario Serrano.
 * Ángela Guijón.
+
 [Enlace a Github]( https://github.com/mariosr13/ISO2_B01-Ejercicio2)
 
 ## Problema 3 - Cuenta bancaria

@@ -264,8 +264,9 @@ Para finalizar, creo que a lo largo del proyecto una de los retos que no hemos c
 
 ### Yolanda
 #### Nota crítica
-
+No se muy bien si la opinión critica es de hablando de nosotros o hablando del grupo, de todas formas, ya se ha expresado en otras criticas la falta de comunicación y de perseverancia de algunos de los componentes, al igual que creo que también es importante destacar la inexperiencia. A título personal, creo que la única crítica que tengo derecho a dar es sobre mi y sobre el trabajo que yo he hecho en el trabajo, desde los primeros toques al visual en los yo los hice mal y los comprendía de forma exageradamente difícil, como mis errores en los vpp en mis iteraciones correspondientes por no poner correctamente el caso de uso (que ya solucione) como el error de imports en Maven ( que también se ha solucionado).
 #### ¿En qué he mejorado como ingeniero de Software?
+En muchas cosas como en organización,paciencia, en desempeño común, en tener una visión más realista de lo que es un proyecto en visión total de ingeniería software junto a otras personas que desempeñan su función y que no controlo yo el total de responsabilidad, ni de resultados ni de horas que puedo echarle. También me ha enseñado en que los trabajos que he venido haciendo conforme la carrera no tenían la planificación que debería, me ha enseñado muchas cosas sobre lo que he venido haciendo que el día de mañana no deberían de estar 
 
 
 

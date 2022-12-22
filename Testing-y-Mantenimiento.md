@@ -1,5 +1,9 @@
 ## Problema 1
+Desarrollado por:
+* Yolanda Galván.
+* Guillermo Cubero.
 
+[Enlace a Github](https://github.com/YolandaGR13/ISO_B01_Problema1)
 ## Problema 2
 
 ## Problema 3 - Cuenta bancaria

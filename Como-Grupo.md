@@ -247,9 +247,16 @@ Con respecto a trabajar en grupo, ha sido todo un reto. Toda la parte de organiz
 Para finalizar, hemos tenido baches durante el camino, que han repercutido al final de la práctica, pero hemos aprendido muchísimo de ellos y de la asignatura. Me considero bastante mejor ingeniera Software que al principio y sé que todavía me queda mucho por aprender. Hemos intentado entregar la práctica lo mejor posible y reflejar el esfuerzo de estas semanas como grupo.
 ### Mario
 #### Nota crítica
+En mi opinion, creo que desde que comenzamos este proyecto el dia , creo que nos ha faltado mucha comunicación entre los integrantes del grupo y hay algunos que se han involucrado más que otros. Sin embargo, en muchos momentos durante el transcurso del proyecto hemos podido aplicarnos todos para resolver los problemas que nos iban apareciendo conforme avanzabamos en el desarrollo. 
+
+En conclusión, nos pondria de nota un 5 ya que a pesar de los problemas que hemos tenido, hemos ido enfrentandolos y superandolos invirtiendo mucho tiempo a pesar de que nuestra planificación no haya sido la mejor, creo que con una mejor planificación desde el principio podriamos haber obtenido un mejor resultado e invirtiendo menos horas. Hemos intentado entregar la práctica de la mejor forma posible para que se pudiera ver todo nuestro esfuerzo a lo largo de estas semanas.
 
 #### ¿En qué he mejorado como ingeniero de Software?
+En lo personal, yo creo que he tenido una gran evolucion como ingeniero del software partiendo de la base que al principio de la asignatura creo que no pensaba como un ingeniero sino como un alumno que unicamente queria aprobar la asignatura sin aprender muchos de los conceptos, unicamente automatizándolos. Cada una de las sesiones de laboratorio que hemos dado han servido para mejorar una faceta de ingeniero ya que muchos de los procedimientos que realizaba antes de impartir esta asignatura. Al llegar a esas sesiones y ver que los problemas planteados eran mucho más simples de resolver de lo que nos pensabamos y viendo los errores que teniamos los tratabamos de resolver de una manera distinta a unicamente tener que sentarte a modificar código.
 
+El mayor cambio que he notado es la manera de enfrentar los problemas ya que antes no realizaba ninguna planificación, ni analizaba practicamente el problema, simplemente veia el problema y me ponia "trastear" con el codigo hasta obtener la solución. Ahora me he dado cuenta que el analisis y la planificación son muy importantes y nos puedes ahorrar muchas horas de trabajo y si hablamos de una empresa también ahorrariamos dinero.
+
+Para finalizar, creo que a lo largo del proyecto una de los retos que no hemos conseguido superar ha sido el trabajo en grupo, que al no conocernos muchos de nosotros el trabajo tan intenso en conjunto que requeria este proyecto nos ha venido un poco grande. Pero, aun asi hemos ido superando todos los baches que nos hemos ido encontrandonos de mejor manera que hemos podido, esto es lo que nos ha hecho mejores ingenieros del Software aunque aun nos queda muchisimo por mejorar.
 ### Rodrigo
 #### Nota crítica
 
